@@ -34,7 +34,7 @@ export default function FAQPage() {
         },
         {
             question: "How do I submit a book proposal or career application?",
-            answer: "For career opportunities, please submit your application through our Careers Page. For book proposals or editorial inquiries, you can email your proposal details to info@childcraftbooks.com."
+            answer: "For career opportunities, please submit your application through our Careers Page. For book proposals or editorial inquiries, you can email your proposal details to hallmarkpublishers@gmail.com."
         }
     ];
 
