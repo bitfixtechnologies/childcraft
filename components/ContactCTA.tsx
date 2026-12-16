@@ -45,7 +45,7 @@ export default function ContactCTA() {
                                 </span>
                                 <div>
                                     <p className="text-[10px] text-slate-300 uppercase tracking-wider font-semibold mb-0.5">Email Us</p>
-                                    <p className="text-xs font-medium hover:text-pink-300 transition-colors cursor-pointer">info@childcraftbooks.com</p>
+                                    <p className="text-xs font-medium hover:text-pink-300 transition-colors cursor-pointer">hallmarkpublishers@gmail.com</p>
                                 </div>
                             </li>
                             <li className="flex items-center gap-4 group/item">
