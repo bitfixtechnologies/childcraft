@@ -85,8 +85,8 @@ export default function Footer() {
                             </li>
                             <li className="flex items-center gap-3 md:gap-4 hover:text-white transition-colors">
                                 <FaEnvelope className="text-white shrink-0" />
-                                <a href="mailto:info@childcraftbooks.com" className="hover:underline">
-                                    info@childcraftbooks.com
+                                <a href="mailto:hallmarkpublishers@gmail.com" className="hover:underline">
+                                    hallmarkpublishers@gmail.com
                                 </a>
                             </li>
                         </ul>
