@@ -67,7 +67,7 @@ const ContactPage = () => {
                                     <div>
                                         <h3 className="text-gray-900 font-semibold mb-1 text-sm md:text-base">Email Address</h3>
                                         <p className="text-gray-600 hover:text-primary transition-colors text-sm md:text-base break-all">
-                                            <a href="mailto:info@childcraftbooks.com">info@childcraftbooks.com</a>
+                                            <a href="mailto:hallmarkpublishers@gmail.com">hallmarkpublishers@gmail.com</a>
                                         </p>
                                     </div>
                                 </div>
